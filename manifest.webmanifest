@@ -1,0 +1,22 @@
+{
+  "name": "Libras Tradutor",
+  "short_name": "Libras",
+  "description": "Traduz o alfabeto manual de Libras pela câmera em texto e voz, e mostra o avatar do VLibras para português em Libras.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f2f4ef",
+  "theme_color": "#2a3fd8",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Libras → Português", "short_name": "Câmera", "url": "./#/camera" },
+    { "name": "Português → Libras", "short_name": "VLibras", "url": "./#/portugues" }
+  ]
+}
